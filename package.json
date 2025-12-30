@@ -1,0 +1,12 @@
+{
+  "name": "johanlabs-infinity",
+  "version": "0.1.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "description": "Agnostic hierarchical summarizer for infinite text using binary tree reduction.",
+  "keywords": ["llm", "summarization", "openai", "ai", "recursive"],
+  "author": "",
+  "license": "MIT"
+}
